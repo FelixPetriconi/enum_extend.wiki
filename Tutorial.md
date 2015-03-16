@@ -47,11 +47,11 @@ enum TrafficLightStates class {
 }
 
 auto yellowStates = [](TrafficLightStates s) { 
-  return (c & TrafficLightStates) != 0;
+  return (s & TrafficLightStates::Yellow) != 0;
 }
 
 for (auto state : enum_extend::FilteredRange<TrafficLightStates>(yellowStates)) {
-  // iterates over Yelloe and YellowRed
+  // iterates over Yellow and YellowRed
 }
 ~~~
 
