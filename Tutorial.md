@@ -1,6 +1,6 @@
-# Range Based Loop Over All Enumerated Values
-## Problem
-## Solution
+## Range Based Loop Over All Enumerated Values
+### Problem
+### Solution
 
 ~~~
 enum Color class {
@@ -14,11 +14,11 @@ for (auto c : enum_extend::range<Color>()) {
 }
 ~~~
 
-# Context Related Loop Over A Subset Of Enumerated Values
-## Problem
+## Context Related Loop Over A Subset Of Enumerated Values
+### Problem
 Some enumerated values are composed from others and we need to iterate over all those where a specific bit is set.
 
-## Solution
+### Solution
 Use the filtered_range and pass a predicate that specifies all valid states.
 ~~~
 enum TrafficLightStates class {
@@ -37,14 +37,14 @@ for (auto state : enum_extend::FilteredRange<TrafficLightStates>(yellowStates)) 
 }
 ~~~
 
-# Incrementing And Decrementing An Enumerated Value
-## Problem
-## Solution
+## Incrementing And Decrementing An Enumerated Value
+### Problem
+### Solution
 
-# Getting A Textual Representation Of An Enumerated Value 
-## Problem
-## Solution
+## Getting A Textual Representation Of An Enumerated Value 
+### Problem
+### Solution
 
-# Binding Several Decorations Onto A Single Enumerated Value
-## Problem
-## Solution
+## Binding Several Decorations Onto A Single Enumerated Value
+### Problem
+### Solution
