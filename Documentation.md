@@ -12,7 +12,6 @@
 | DECLARE_2_DECORATED_ENUM_CLASS | NAME, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Declares a decorated C++11 class with two decorations |
 | DECLARE_2_DECORATED_TYPED_ENUM | NAME, ENUM_TYPE, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Declares an enum with an explicit type and two decorations |
 | DECLARE_2_DECORATED_TYPED_ENUM_CLASS | NAME, ENUM_TYPE, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Declares a C++11 enum with an explicit type and two decorations |
-
 | DEFINE_ENUM | NAME, ENUMERATIONS | Implementation part for a C enum |
 | DEFINE_ENUM_CLASS | NAME, ENUMERATIONS | Implementation part for a C++11 enum class |
 | DEFINE_TYPED_ENUM | NAME, TYPE, ENUMERATIONS | Implementation part for an enum with an explicit type |
