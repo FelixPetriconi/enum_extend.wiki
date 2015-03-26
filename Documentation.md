@@ -1,3 +1,6 @@
+This is a list of all existing macros to declare and define the necessary code to use the enum_library::extender. Since the macros are based on boost-preprocessor, the number of passed enum values is limited to 256 values.
+
+
 | Macro | Parameters | Comment |
 --------|------------|----------
 | DECLARE_ENUM | NAME, ENUMERATIONS | Declares C enum |
@@ -23,6 +26,5 @@
 | DEFINE_2_DECORATED_ENUM | NAME, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Implementation part for a decorated C enum with two decorations |
 | DEFINE_2_DECORATED_ENUM_CLASS | NAME, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Implementation part for a decorated C++11 class with two decorations |
 | DEFINE_2_DECORATED_TYPED_ENUM | NAME, ENUM_TYPE, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Implementation part for an enum with an explicit type and two decorations |
-| DEFINE_2_DECORATED_TYPED_ENUM_CLASS | NAME, ENUM_TYPE, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Implementation part for a C++11 
+| DEFINE_2_DECORATED_TYPED_ENUM_CLASS | NAME, ENUM_TYPE, DECO_TYPE1, DECO_TYPE2, ENUMERATIONS | Implementation part for a C++11 |
 
- 
