@@ -2,6 +2,39 @@
 It is necessary to specialize the enum_extend::extender class with the enum type and initialize it with all existing values:
 
 ~~~C++
+enum class Color
+{
+  Red = 0, 
+  Green = 4, 
+  Blue = 8
+};
+
+template <>
+enum_extend::extender<Color>::instances
+  enum_extend::extender<Color>::all_values = { 
+    Color::Red, Color::Green, Color::Blue
+  };
+ 
+ 
+Color& operator++(Color& e) { 
+  return enum_extend::extender<Color>::increment(e); 
+} 
+ 
+Color& operator--(Color& e) { 
+  return enum_extend::extender<Color>::decrement(e); 
+}
+ 
+Color operator++(Color& e, int) {                                            
+  auto tmp = e;                                                            
+  enum_extend::extender<Color>::increment(e);
+  return tmp;                                                              
+}                                                                          
+ 
+Color operator--(Color& e, int) {                                            
+  auto tmp = e;                                                            
+  enum_extend::extender<Color>::decrement(e);
+  return tmp;                                                              
+}                   
 ~~~
 
 Doing this manually has the disadvantage that one has to write all enumerated values twice, first at the declaration and the again for the specialization. Additionally one might forget to update the implementation part when one changes the enum declaration. So there is a set of macros that helps to circumvent bost:
